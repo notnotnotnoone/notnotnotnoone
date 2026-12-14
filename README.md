@@ -10,7 +10,7 @@ I'm a Grade 9 student at WVSS. I build tools for problems I run into: free AI AP
 
 **Many free LLM APIs behind one local, OpenAI-compatible endpoint.** Free tiers run out fast, so flexrouter pools them. An app asks for a "bucket" of models instead of a specific one, and flexrouter picks a healthy model that is under its rate limit and spend cap and can fit the prompt. If that model fails, it retries on the next one. It also rotates between multiple API keys and has a live dashboard. It's built for apps and scripts, not coding agents.
 
-`Python` · [Code](https://github.com/notnotnotnoone/flexrouter) · [Interactive tour](https://notnotnotnoone.github.io/) · [14-second failover demo](https://github.com/notnotnotnoone/flexrouter/blob/HEAD/docs/assets/flexrouter-demo-readme.mp4)
+`Python` · [Code](https://github.com/notnotnotnoone/flexrouter) · [Interactive tour](https://notnotnotnoone.github.io/flexrouter/) · [14-second failover demo](https://github.com/notnotnotnoone/flexrouter/blob/HEAD/docs/assets/flexrouter-demo-readme.mp4)
 
 <img src="https://raw.githubusercontent.com/notnotnotnoone/flexrouter/HEAD/docs/assets/tour/overview.png" alt="flexrouter dashboard" width="800">
 
