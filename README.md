@@ -1,6 +1,6 @@
-# Hi, I'm Daniel 👋
+# Hi, I'm Daniel 
 
-I'm a Grade 9 student at WVSS. I build tools for problems I run into: free AI APIs that run out, shuffle that keeps playing the same songs, a laptop that cooks itself in my bag.
+I'm a Grade 9 student at WVSS.
 
 **Jump to:** [flexrouter](#flexrouter) · [Smarter Shuffle](#smarter-shuffle) · [STUDIO/0](#studio0) · [Santa's Workplace](#santas-workplace) · [Completionist](#completionist) · [Clamshell](#clamshell) · [Stash](#stash) · [Agora](#agora) · [ytphone](#ytphone) · [Dev tools](#tools-for-working-with-ai-agents)
 
