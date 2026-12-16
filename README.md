@@ -26,6 +26,8 @@ Any tool or SDK that speaks `/v1/chat/completions` can point at `http://localhos
 
 Smarter Shuffle queues songs on your active Spotify playback, picked by analyzing the audio itself. Each cycle it gathers candidates close to and far from your taste, runs them through a stack of audio models (MuQ-MuLan or CLAP embeddings, librosa for tempo, key and loudness so transitions line up, and custom "more like this, less like that" axes you define), and scores them. The winner goes into the queue. Optional extras add vocal, drum and bass separation and a second AI model's critique of the track.
 
+**Requires a Spotify Premium account.** It controls your playback and queue, and Spotify limits that to Premium. Free accounts won't work.
+
 It learns from how you listen. Replaying a song counts for it, skipping counts against it. A 3D Song Galaxy in the browser shows the clusters, a live Decision Log explains each pick, and a Wildcard option deliberately breaks the pattern. The heavy models can run on Modal T4 GPUs for 24/7 cloud mode, and a Discord bot can control it from your phone. Runs on Windows through `Start.bat` or `python3 start.py` on Mac and Linux, with a setup page at `127.0.0.1:8787`.
 
 <img src="https://raw.githubusercontent.com/notnotnotnoone/smarter-shuffle/HEAD/docs/media/audio-forensics-pipeline.png" alt="Smarter Shuffle audio analysis and ranking pipeline" width="800">
