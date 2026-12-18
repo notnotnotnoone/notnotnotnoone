@@ -4,7 +4,7 @@ Grade 9 at WVSS. I build AI tools, web projects, and small AI models, mostly in 
 
 Portfolio: [notnotnotnoone.github.io](https://notnotnotnoone.github.io)
 
-**Jump to:** [flexrouter](#flexrouter) · [Smarter Shuffle](#smarter-shuffle) · [STUDIO/0](#studio0) · [Santa's Workplace](#santas-workplace) · [Completionist](#completionist) · [Clamshell](#clamshell) · [Stash](#stash) · [Agora](#agora) · [ytphone](#ytphone) · [Agent tools](#agent-tools)
+**Jump to:** [flexrouter](#flexrouter) · [agent-eta](#agent-eta) · [Smarter Shuffle](#smarter-shuffle) · [STUDIO/0](#studio0) · [Santa's Workplace](#santas-workplace) · [Completionist](#completionist) · [Clamshell](#clamshell) · [Stash](#stash) · [Agora](#agora) · [ytphone](#ytphone) · [Agent tools](#agent-tools)
 
 ---
 
@@ -19,6 +19,18 @@ flexrouter runs locally and puts several free-tier LLM APIs behind one OpenAI-co
 Any tool or SDK that speaks `/v1/chat/completions` can point at `http://localhost:4891/v1` with no code changes. It has a live dashboard. It's built for apps and scripts, not coding agents. The project is feature-complete and lightly maintained: bug reports are welcome, and for broader provider coverage the README points to OmniRoute instead. Over 300 commits went into it, mostly building, reviewing and fixing. MIT licensed.
 
 <img src="https://raw.githubusercontent.com/notnotnotnoone/flexrouter/HEAD/docs/assets/tour/overview.png" alt="flexrouter dashboard" width="800">
+
+### agent-eta
+
+`Python` · [Code](https://github.com/notnotnotnoone/agent-eta) · [Technical report](https://github.com/notnotnotnoone/agent-eta/blob/HEAD/docs/whitepaper.md)
+
+agent-eta answers the question every coding-agent interface leaves out: how much longer? It's a local, model-agnostic ETA for live sessions in Claude Code, Codex CLI, OpenCode and Antigravity. It reads the session log your agent is already writing and predicts the remaining tokens, tool steps, seconds and cost, using three small models I trained, called **lynxhorizon-1** (lite, flash and pro). Flash and pro weights are coming later.
+
+It never predicts wall-clock seconds directly. It predicts remaining work (tokens and steps), and a runtime layer converts that into time using generation and tool speed measured from the live session: `ETA = remaining_tokens / live_tok_per_s + remaining_steps × live_tool_s`.
+
+On 5,104 held-out examples, **lynxhorizon-1 lite** (XGBoost over `bge-small` embeddings, about 1e10 FLOPs per query) posts the lowest token error, step error and median ETA error at 23.8 s. But it only beats a stats-only baseline (24.8 s) and an always-predict-the-median baseline (27.3 s) by a few seconds. A LoRA fine-tune of RWKV-7 1.5B (**pro**), with about 100x more compute, didn't beat lite on the full split. I'm publishing it as a measured negative result: the bigger model lost.
+
+<img src="https://raw.githubusercontent.com/notnotnotnoone/agent-eta/HEAD/docs/figures/1_pareto_compute_frontier.png" alt="Inference-compute Pareto frontier: FLOPs per query versus median and mean ETA error" width="800">
 
 ### Smarter Shuffle
 
