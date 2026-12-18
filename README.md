@@ -1,6 +1,6 @@
 # Daniel (notnotnotnoone)
 
-Grade 9 at WVSS. I build AI tools, desktop utilities and small web projects, mostly in Python, TypeScript, Go and C++.
+Grade 9 at WVSS. I build AI tools, web projects, and small AI models, mostly in Python, TypeScript, Go and C++.
 
 Portfolio: [notnotnotnoone.github.io](https://notnotnotnoone.github.io)
 
