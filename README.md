@@ -118,9 +118,3 @@ Downloads are resumable. Re-paste a playlist to skip finished tracks, and phone 
 
 - **[ai-sync](https://github.com/notnotnotnoone/ai-sync)**: one hub that syncs MCP servers, skills and instructions across Claude, Codex, Gemini, Opencode and CommandCode. It's preview-first: nothing writes until you pass `--apply`. Skills are additive, so it never deletes files that only exist on the destination. Provider overlays let you ship a skill to one agent without leaking it to the rest. An optional allowlist manifest controls exactly which skills sync. It's at 0.1 beta, Windows-first.
 - **[roadmap-gen](https://github.com/notnotnotnoone/roadmap-gen)**: a Git-versioned visual roadmap and task board for any repo, built so AI agents can update it and you can read it. It's zero-dependency: Python stdlib plus plain HTML, CSS and JS. The highway map shows versions as interchanges, subsystems as lanes and tasks as mile markers. The task board filters by status, milestone or keyword. Double-click the HTML file to open it offline. A validator runs as a pre-commit check.
-
----
-
-## How I work
-
-I use four AI coding agents. Most of these projects went through many rounds of building, reviewing and fixing, not one prompt.
